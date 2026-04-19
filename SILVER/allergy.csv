@@ -1,0 +1,92 @@
+resourceType,id,type,category,criticality,recordedDate,clinicalStatus.coding,verificationStatus.coding,code.text,subject.reference,reaction.text,reaction.severity
+AllergyIntolerance,b62970c9-9afd-75e1-15bd-f4bf6cf416b3,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,Allergic disposition (finding),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,,
+AllergyIntolerance,b62970c9-9afd-75e1-016b-2c71b6e725e9,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,Mold (organism),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,Cutaneous hypersensitivity (disorder),
+AllergyIntolerance,b62970c9-9afd-75e1-b150-e00772efe6c0,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,House dust mite (organism),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,,
+AllergyIntolerance,b62970c9-9afd-75e1-133c-112e50f9c7e5,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,Animal dander (substance),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,Wheal (finding),moderate
+AllergyIntolerance,b62970c9-9afd-75e1-6e42-f998b55fe623,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,Grass pollen (substance),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,,
+AllergyIntolerance,b62970c9-9afd-75e1-9854-dd4a30b02653,allergy,environment,low,1959-07-08T16:11:26+00:00,active,confirmed,Tree pollen (substance),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,,
+AllergyIntolerance,b62970c9-9afd-75e1-6dc0-735d076e1b34,allergy,medication,low,1959-07-08T16:11:26+00:00,active,confirmed,Sulfamethoxazole / Trimethoprim,b62970c9-9afd-75e1-33bf-2785b4a5bfc1,,
+AllergyIntolerance,b62970c9-9afd-75e1-3a28-b667454e06e4,allergy,food,low,1959-07-08T16:11:26+00:00,active,confirmed,Glycine max (substance),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,Diarrhea (finding),
+AllergyIntolerance,b62970c9-9afd-75e1-fde1-e90e63b3db21,allergy,food,low,1959-07-08T16:11:26+00:00,active,confirmed,Fish (substance),b62970c9-9afd-75e1-33bf-2785b4a5bfc1,Dyspnea (finding),mild
+AllergyIntolerance,420f87a4-c8bd-270c-e7e8-d662c1762294,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,Allergic disposition (finding),420f87a4-c8bd-270c-21ee-be5fc112c1df,,
+AllergyIntolerance,420f87a4-c8bd-270c-2f8d-b652250af4b6,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,Mold (organism),420f87a4-c8bd-270c-21ee-be5fc112c1df,Nasal discharge present (situation),
+AllergyIntolerance,420f87a4-c8bd-270c-f10a-0dd5d59e0f69,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,House dust mite (organism),420f87a4-c8bd-270c-21ee-be5fc112c1df,,
+AllergyIntolerance,420f87a4-c8bd-270c-3732-3fa86e8c2387,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,Animal dander (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,Dyspnea (finding),moderate
+AllergyIntolerance,420f87a4-c8bd-270c-6ddd-c10a90869dcd,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,Grass pollen (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,,
+AllergyIntolerance,420f87a4-c8bd-270c-ea58-3ced81eb3076,allergy,environment,low,1971-12-15T18:04:45+00:00,active,confirmed,Tree pollen (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,,
+AllergyIntolerance,420f87a4-c8bd-270c-cabb-9e97bf06f866,intolerance,medication,low,1971-12-15T18:04:45+00:00,active,confirmed,Lisinopril,420f87a4-c8bd-270c-21ee-be5fc112c1df,Cough (finding),
+AllergyIntolerance,420f87a4-c8bd-270c-fbef-6e4c3c3c65b2,allergy,food,low,1971-12-15T18:04:45+00:00,active,confirmed,Cow's milk (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,Finding of vomiting (finding),
+AllergyIntolerance,420f87a4-c8bd-270c-2cf0-4da2a89b692e,allergy,food,low,1971-12-15T18:04:45+00:00,active,confirmed,Shellfish (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,Wheal (finding),moderate
+AllergyIntolerance,420f87a4-c8bd-270c-239b-6f1b7a1cbc34,allergy,food,low,1971-12-15T18:04:45+00:00,active,confirmed,Peanut (substance),420f87a4-c8bd-270c-21ee-be5fc112c1df,Wheal (finding),mild
+AllergyIntolerance,f7502214-dd51-54d5-de88-67d437b39a13,allergy,environment,low,1955-02-25T00:38:40+00:00,active,confirmed,Allergic disposition (finding),f7502214-dd51-54d5-77f9-07685dd2baa7,,
+AllergyIntolerance,f7502214-dd51-54d5-548f-d0d9d0dc522e,allergy,food,low,1955-02-25T00:38:40+00:00,active,confirmed,Shellfish (substance),f7502214-dd51-54d5-77f9-07685dd2baa7,Eruption of skin (disorder),severe
+AllergyIntolerance,a5125941-e332-6bc0-8a70-b1b837580345,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Allergic disposition (finding),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-539f-6abf73418bcf,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Bee venom (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-27d0-16a2b88bd2c6,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Mold (organism),a5125941-e332-6bc0-130d-30c2cf3d0a70,Nasal discharge present (situation),
+AllergyIntolerance,a5125941-e332-6bc0-27fa-c420ae642ad3,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,House dust mite (organism),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-b277-39578c1d2b14,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Animal dander (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,Eruption of skin (disorder),moderate
+AllergyIntolerance,a5125941-e332-6bc0-1ec2-91fd5360fc4d,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Grass pollen (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-aaa3-d12b4d1e0d8f,allergy,environment,low,1973-09-12T05:42:14+00:00,active,confirmed,Tree pollen (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-e950-41a1386bb21c,intolerance,medication,low,1973-09-12T05:42:14+00:00,active,confirmed,Lisinopril,a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-d9c0-da5924185f3a,allergy,food,low,1973-09-12T05:42:14+00:00,active,confirmed,Glycine max (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,Wheal (finding),
+AllergyIntolerance,a5125941-e332-6bc0-23c3-8a5c307c01cd,allergy,food,low,1973-09-12T05:42:14+00:00,active,confirmed,Eggs (edible) (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,,
+AllergyIntolerance,a5125941-e332-6bc0-73fa-439ccc4a9a55,allergy,food,low,1973-09-12T05:42:14+00:00,active,confirmed,Wheat (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,Eruption of skin (disorder),
+AllergyIntolerance,a5125941-e332-6bc0-3df1-1c0aae77a225,allergy,food,low,1973-09-12T05:42:14+00:00,active,confirmed,Tree nut (substance),a5125941-e332-6bc0-130d-30c2cf3d0a70,Dyspnea (finding),
+AllergyIntolerance,48285625-44de-4df1-570c-0dcf541143bc,allergy,environment,low,1995-12-02T13:01:23+00:00,active,confirmed,Allergic disposition (finding),48285625-44de-4df1-339d-149f6e05e324,,
+AllergyIntolerance,48285625-44de-4df1-3e37-8d25d1ec59e8,allergy,environment,low,1995-12-02T13:01:23+00:00,active,confirmed,Tree pollen (substance),48285625-44de-4df1-339d-149f6e05e324,,
+AllergyIntolerance,12a994a3-94e9-8090-6a46-ac7ef09f55ad,allergy,environment,low,1969-02-04T06:33:12+00:00,active,confirmed,Allergic disposition (finding),12a994a3-94e9-8090-f0c4-a73d3ba9f7f1,,
+AllergyIntolerance,12a994a3-94e9-8090-5a7b-013530795520,allergy,medication,low,1969-02-04T06:33:12+00:00,active,confirmed,Penicillin V,12a994a3-94e9-8090-f0c4-a73d3ba9f7f1,Wheal (finding),mild
+AllergyIntolerance,12a994a3-94e9-8090-bd0d-56f6dacf05b5,allergy,food,low,1969-02-04T06:33:12+00:00,active,confirmed,Wheat (substance),12a994a3-94e9-8090-f0c4-a73d3ba9f7f1,Eruption of skin (disorder),
+AllergyIntolerance,5e67e2d8-2bd6-e197-2846-45214f3220cf,allergy,environment,low,1966-08-04T12:48:33+00:00,active,confirmed,Allergic disposition (finding),5e67e2d8-2bd6-e197-c38f-351235530f29,,
+AllergyIntolerance,5e67e2d8-2bd6-e197-f3d1-e338345ff649,allergy,medication,low,1966-08-04T12:48:33+00:00,active,confirmed,Aspirin,5e67e2d8-2bd6-e197-c38f-351235530f29,Abdominal pain (finding),
+AllergyIntolerance,5e67e2d8-2bd6-e197-c5ae-3b055de6fb73,allergy,food,low,1966-08-04T12:48:33+00:00,active,confirmed,Eggs (edible) (substance),5e67e2d8-2bd6-e197-c38f-351235530f29,Allergic angioedema (disorder),
+AllergyIntolerance,741d0bc0-d425-6fca-0204-4faf3d9a848c,allergy,environment,low,2014-12-22T05:59:55+00:00,active,confirmed,Allergic disposition (finding),741d0bc0-d425-6fca-622a-ab5bd140fed5,,
+AllergyIntolerance,2efabc76-892a-b1cf-8402-06f42f088b0e,allergy,environment,low,1998-12-09T12:40:42+00:00,active,confirmed,Allergic disposition (finding),2efabc76-892a-b1cf-f47b-4c046d7b197d,,
+AllergyIntolerance,2efabc76-892a-b1cf-0a08-c4071d396a54,allergy,environment,low,1998-12-09T12:40:42+00:00,active,confirmed,Animal dander (substance),2efabc76-892a-b1cf-f47b-4c046d7b197d,Wheal (finding),
+AllergyIntolerance,2efabc76-892a-b1cf-f7d4-154932824ce4,allergy,medication,low,1998-12-09T12:40:42+00:00,active,confirmed,Sulfamethoxazole / Trimethoprim,2efabc76-892a-b1cf-f47b-4c046d7b197d,Wheal (finding),
+AllergyIntolerance,2efabc76-892a-b1cf-95d5-72f76ee82478,allergy,medication,low,1998-12-09T12:40:42+00:00,active,confirmed,Aspirin,2efabc76-892a-b1cf-f47b-4c046d7b197d,,
+AllergyIntolerance,2efabc76-892a-b1cf-1d4c-72816937d350,allergy,medication,low,1998-12-09T12:40:42+00:00,active,confirmed,Penicillin V,2efabc76-892a-b1cf-f47b-4c046d7b197d,Wheal (finding),
+AllergyIntolerance,a1f0a62f-1efd-7a61-9e6b-9c461927c03b,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,Allergic disposition (finding),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,,
+AllergyIntolerance,a1f0a62f-1efd-7a61-0cd7-212eb13851ef,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,Mold (organism),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,Cutaneous hypersensitivity (disorder),
+AllergyIntolerance,a1f0a62f-1efd-7a61-3612-cb2f0af061a4,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,House dust mite (organism),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,,
+AllergyIntolerance,a1f0a62f-1efd-7a61-c9ab-4f788878a464,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,Animal dander (substance),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,Dyspnea (finding),mild
+AllergyIntolerance,a1f0a62f-1efd-7a61-d34f-1587333e87a3,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,Grass pollen (substance),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,,
+AllergyIntolerance,a1f0a62f-1efd-7a61-b677-7ab4ea6c10ed,allergy,environment,low,2013-10-10T16:08:42+00:00,active,confirmed,Tree pollen (substance),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,,
+AllergyIntolerance,a1f0a62f-1efd-7a61-5dd6-66f57625e847,allergy,food,low,2013-10-10T16:08:42+00:00,active,confirmed,Eggs (edible) (substance),a1f0a62f-1efd-7a61-e5b7-f61b80595eab,,
+AllergyIntolerance,a60ec9e0-e936-a050-e493-3d0c0d63aacc,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,Allergic disposition (finding),a60ec9e0-e936-a050-040f-799670594913,,
+AllergyIntolerance,a60ec9e0-e936-a050-0df3-e864a479d6c3,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,Mold (organism),a60ec9e0-e936-a050-040f-799670594913,,
+AllergyIntolerance,a60ec9e0-e936-a050-2ba0-2654cac046bc,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,House dust mite (organism),a60ec9e0-e936-a050-040f-799670594913,,
+AllergyIntolerance,a60ec9e0-e936-a050-3cdd-f9368a2421fe,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,Animal dander (substance),a60ec9e0-e936-a050-040f-799670594913,Dyspnea (finding),mild
+AllergyIntolerance,a60ec9e0-e936-a050-6743-c6d7cb180e72,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,Grass pollen (substance),a60ec9e0-e936-a050-040f-799670594913,,
+AllergyIntolerance,a60ec9e0-e936-a050-3f7a-fab1b59801c6,allergy,environment,low,2011-01-10T09:26:38+00:00,active,confirmed,Tree pollen (substance),a60ec9e0-e936-a050-040f-799670594913,,
+AllergyIntolerance,a60ec9e0-e936-a050-f9b2-d7aec117048f,allergy,food,low,2011-01-10T09:26:38+00:00,active,confirmed,Cow's milk (substance),a60ec9e0-e936-a050-040f-799670594913,Wheal (finding),
+AllergyIntolerance,a60ec9e0-e936-a050-6b6a-e9cadd81f791,allergy,food,low,2011-01-10T09:26:38+00:00,active,confirmed,Fish (substance),a60ec9e0-e936-a050-040f-799670594913,Dyspnea (finding),
+AllergyIntolerance,a60ec9e0-e936-a050-71e3-fc1e7d64732b,allergy,food,low,2011-01-10T09:26:38+00:00,active,confirmed,Tree nut (substance),a60ec9e0-e936-a050-040f-799670594913,Wheal (finding),moderate
+AllergyIntolerance,6f0f1164-606d-f41d-a2f8-658b0c81a410,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Allergic disposition (finding),6f0f1164-606d-f41d-d925-fa8fa7d26812,,
+AllergyIntolerance,6f0f1164-606d-f41d-240f-7d7171dd4a68,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Latex (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,Wheal (finding),
+AllergyIntolerance,6f0f1164-606d-f41d-73f8-66fc5aae3aea,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Mold (organism),6f0f1164-606d-f41d-d925-fa8fa7d26812,Cutaneous hypersensitivity (disorder),
+AllergyIntolerance,6f0f1164-606d-f41d-5524-dd031c7dd8f9,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,House dust mite (organism),6f0f1164-606d-f41d-d925-fa8fa7d26812,,
+AllergyIntolerance,6f0f1164-606d-f41d-e535-87920ad516f3,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Animal dander (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,Rhinoconjunctivitis (disorder),
+AllergyIntolerance,6f0f1164-606d-f41d-9e02-a952f261959b,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Grass pollen (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,,
+AllergyIntolerance,6f0f1164-606d-f41d-fd71-a187e1cb642a,allergy,environment,low,1986-05-23T07:06:10+00:00,active,confirmed,Tree pollen (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,,
+AllergyIntolerance,6f0f1164-606d-f41d-c63e-3a6374d26cf9,allergy,food,low,1986-05-23T07:06:10+00:00,active,confirmed,Wheat (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,Eruption of skin (disorder),
+AllergyIntolerance,6f0f1164-606d-f41d-4415-b97b67a2b9ca,allergy,food,low,1986-05-23T07:06:10+00:00,active,confirmed,Shellfish (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,Eruption of skin (disorder),
+AllergyIntolerance,6f0f1164-606d-f41d-a857-a1c6ad8d9a9c,allergy,food,low,1986-05-23T07:06:10+00:00,active,confirmed,Peanut (substance),6f0f1164-606d-f41d-d925-fa8fa7d26812,Wheal (finding),
+AllergyIntolerance,6754c4af-3a46-d0d4-07bb-03357fd9940f,allergy,environment,low,1967-09-20T07:54:15+00:00,active,confirmed,Allergic disposition (finding),6754c4af-3a46-d0d4-d1df-6bc0fe400b65,,
+AllergyIntolerance,1f6c9559-35f5-528c-5f0e-5315f90438bd,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,Allergic disposition (finding),1f6c9559-35f5-528c-a64e-8f1929ea35fd,,
+AllergyIntolerance,1f6c9559-35f5-528c-7bb2-afb796cc88e9,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,Mold (organism),1f6c9559-35f5-528c-a64e-8f1929ea35fd,Cutaneous hypersensitivity (disorder),mild
+AllergyIntolerance,1f6c9559-35f5-528c-9e14-3c0ad4ce9e5b,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,House dust mite (organism),1f6c9559-35f5-528c-a64e-8f1929ea35fd,,
+AllergyIntolerance,1f6c9559-35f5-528c-2621-01d07dd1c1bc,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,Animal dander (substance),1f6c9559-35f5-528c-a64e-8f1929ea35fd,Wheal (finding),moderate
+AllergyIntolerance,1f6c9559-35f5-528c-3b20-3cbf76ed37b3,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,Grass pollen (substance),1f6c9559-35f5-528c-a64e-8f1929ea35fd,,
+AllergyIntolerance,1f6c9559-35f5-528c-bd87-e4ff4c908f02,allergy,environment,low,1986-05-15T03:39:22+00:00,active,confirmed,Tree pollen (substance),1f6c9559-35f5-528c-a64e-8f1929ea35fd,,
+AllergyIntolerance,1f6c9559-35f5-528c-37b9-6d567d3dd533,intolerance,medication,low,1986-05-15T03:39:22+00:00,active,confirmed,Lisinopril,1f6c9559-35f5-528c-a64e-8f1929ea35fd,Dyspnea (finding),moderate
+AllergyIntolerance,1f6c9559-35f5-528c-004d-d0830a61ea92,allergy,medication,low,1986-05-15T03:39:22+00:00,active,confirmed,Aspirin,1f6c9559-35f5-528c-a64e-8f1929ea35fd,,
+AllergyIntolerance,1f6c9559-35f5-528c-08b0-2e14cf651590,allergy,food,low,1986-05-15T03:39:22+00:00,active,confirmed,Wheat (substance),1f6c9559-35f5-528c-a64e-8f1929ea35fd,Eruption of skin (disorder),
+AllergyIntolerance,1f6c9559-35f5-528c-8eab-b4c3fbb4180b,allergy,food,low,1986-05-15T03:39:22+00:00,active,confirmed,Shellfish (substance),1f6c9559-35f5-528c-a64e-8f1929ea35fd,Wheal (finding),moderate
+AllergyIntolerance,9fa85468-3fea-eda9-03af-682fdf8fcaf9,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Allergic disposition (finding),9fa85468-3fea-eda9-a11e-49ed2001f87a,,
+AllergyIntolerance,9fa85468-3fea-eda9-6931-6fb4bc47b62f,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Latex (substance),9fa85468-3fea-eda9-a11e-49ed2001f87a,Wheal (finding),
+AllergyIntolerance,9fa85468-3fea-eda9-4102-c8df7da19843,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Bee venom (substance),9fa85468-3fea-eda9-a11e-49ed2001f87a,Eruption of skin (disorder),
+AllergyIntolerance,9fa85468-3fea-eda9-3f17-c29ca126b4c5,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Mold (organism),9fa85468-3fea-eda9-a11e-49ed2001f87a,,
+AllergyIntolerance,9fa85468-3fea-eda9-8c52-96b0f5c84cb3,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,House dust mite (organism),9fa85468-3fea-eda9-a11e-49ed2001f87a,,
+AllergyIntolerance,9fa85468-3fea-eda9-8f06-1cae8d745647,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Animal dander (substance),9fa85468-3fea-eda9-a11e-49ed2001f87a,Cough (finding),moderate
+AllergyIntolerance,9fa85468-3fea-eda9-24ca-a0c921bfa4fe,allergy,environment,low,2019-08-26T00:47:40+00:00,active,confirmed,Tree pollen (substance),9fa85468-3fea-eda9-a11e-49ed2001f87a,,
